@@ -2,7 +2,7 @@
   "_comment": "站長卡 + 作品 Dock + 假手機。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變。dock:true 的放在頁尾 Dock(精選);全部作品照 group 排在右下角的假手機裡。",
   "brand": {
     "name": "切版職人",
-    "home": "https://jeffrey0117.github.io/",
+    "home": "https://jeffrey0117.github.io/jeffrey-apps/",
     "github": "https://github.com/Jeffrey0117"
   },
   "owner": {
@@ -18,7 +18,7 @@
       },
       {
         "label": "我做的所有東西",
-        "url": "https://jeffrey0117.github.io/"
+        "url": "https://jeffrey0117.github.io/jeffrey-apps/"
       }
     ],
     "works": [
