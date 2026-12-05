@@ -1,5 +1,5 @@
 {
-  "_comment": "站長卡 + 作品 Dock。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變。owner.works 照順序;沒有 group 的直接擺在 Dock 上,有 group 的收進同名的分類堆疊。",
+  "_comment": "站長卡 + 作品 Dock + 假手機。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變。dock:true 的放在頁尾 Dock(精選);全部作品照 group 排在右下角的假手機裡。",
   "brand": {
     "name": "切版職人",
     "home": "https://jeffrey0117.github.io/",
@@ -26,32 +26,37 @@
         "name": "Pipee",
         "desc": "拖放部署，即時上線",
         "url": "https://pipee.tw/",
-        "icon": "https://pipee.tw/apple-touch-icon.png"
+        "icon": "https://pipee.tw/apple-touch-icon.png",
+        "dock": true
       },
       {
         "name": "Pokkit",
         "desc": "隨手一丟，拿短網址分享",
         "url": "https://pokkit.pipee.tw/",
-        "icon": "https://pokkit.pipee.tw/apple-touch-icon.png"
+        "icon": "https://pokkit.pipee.tw/apple-touch-icon.png",
+        "dock": true
       },
       {
         "name": "拍吧",
         "desc": "貼一段稿，剩下交給我：自動出短影片",
         "url": "https://plottr.isnowfriend.com/",
-        "icon": "https://plottr.isnowfriend.com/favicon.svg?v=duck"
+        "icon": "https://plottr.isnowfriend.com/favicon.svg?v=duck",
+        "dock": true
       },
       {
         "name": "Classroo",
         "desc": "拿回你的教室：線上課程與數位商品",
         "url": "https://classroo.tw/",
-        "icon": "https://jeffrey0117.github.io/assets/dock/classroo.png"
+        "icon": "https://jeffrey0117.github.io/assets/dock/classroo.png",
+        "dock": true
       },
       {
         "name": "takeENGLISH",
         "desc": "這句英文，影集都怎麼說？",
         "url": "https://phrase.pipee.tw/",
         "icon": "https://phrase.pipee.tw/icon-192.png",
-        "group": "學英文"
+        "group": "學英文",
+        "dock": true
       },
       {
         "name": "ReelScript",
@@ -86,7 +91,8 @@
         "desc": "NT$99 起的知識委託",
         "url": "https://newoo.isnowfriend.com/",
         "icon": "https://newoo.isnowfriend.com/icon.svg",
-        "group": "賺錢市集"
+        "group": "賺錢市集",
+        "dock": true
       },
       {
         "name": "Makee",
@@ -149,7 +155,8 @@
         "desc": "免登入、沒廣告的線上五子棋",
         "url": "https://qiba.pipee.tw/",
         "icon": "https://jeffrey0117.github.io/assets/dock/qiba.svg",
-        "group": "小玩具"
+        "group": "小玩具",
+        "dock": true
       },
       {
         "name": "嗨嗨",
