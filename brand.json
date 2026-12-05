@@ -71,6 +71,30 @@
         "icon": "https://clipay.isnowfriend.com/favicon.svg"
       },
       {
+        "name": "Makee",
+        "desc": "數位打工 × 帳號交易平台",
+        "url": "https://makee.isnowfriend.com/",
+        "icon": "https://makee.isnowfriend.com/icon.svg"
+      },
+      {
+        "name": "Quickky",
+        "desc": "不靠演算法、不怕被封的個人頁",
+        "url": "https://quickky.isnowfriend.com/",
+        "icon": "https://quickky.isnowfriend.com/static/icon-180.png"
+      },
+      {
+        "name": "揪可樂",
+        "desc": "台中小聚・讀書會・英文聊天",
+        "url": "https://wemeet.pipee.tw/",
+        "icon": "https://wemeet.pipee.tw/logo-icon.png"
+      },
+      {
+        "name": "杰神英文",
+        "desc": "短影片學英文",
+        "url": "https://english.isnowfriend.com/",
+        "icon": "https://english.isnowfriend.com/uploads/mw4gaebr-bad87aca-jeffrey-logo.png"
+      },
+      {
         "name": "tunebox",
         "desc": "共享點歌機：一機播放，大家點歌",
         "url": "https://tunebox.isnowfriend.com/",
@@ -83,6 +107,30 @@
         "icon": "https://pdfluv.isnowfriend.com/icon.svg"
       },
       {
+        "name": "OG-og",
+        "desc": "OG 圖試衣間：貼網址挑模板出圖",
+        "url": "https://og.isnowfriend.com/",
+        "icon": "https://og.isnowfriend.com/favicon.svg"
+      },
+      {
+        "name": "ReelMaker",
+        "desc": "短影片知識圖解",
+        "url": "https://reelmaker.isnowfriend.com/",
+        "icon": "https://reelmaker.isnowfriend.com/favicon.svg"
+      },
+      {
+        "name": "PlanDone",
+        "desc": "一年計畫日記",
+        "url": "https://plandone.isnowfriend.com/",
+        "icon": "https://plandone.isnowfriend.com/favicon.svg"
+      },
+      {
+        "name": "換書不可",
+        "desc": "換書社群",
+        "url": "https://happybook.isnowfriend.com/",
+        "icon": "https://happybook.isnowfriend.com/favicon.png"
+      },
+      {
         "name": "MST 測速",
         "desc": "5 秒測出下載速度、Ping 與抖動",
         "url": "https://myspeedtest.isnowfriend.com/",
@@ -93,6 +141,12 @@
         "desc": "匿名一對一聊天",
         "url": "https://hihi.pipee.tw/",
         "icon": "https://hihi.pipee.tw/favicon.svg"
+      },
+      {
+        "name": "Can We Back?",
+        "desc": "挽回指數分析",
+        "url": "https://canweback.isnowfriend.com/",
+        "icon": "https://canweback.isnowfriend.com/apple-touch-icon.png"
       }
     ]
   },
