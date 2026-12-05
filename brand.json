@@ -61,7 +61,8 @@
       {
         "name": "Newoo",
         "desc": "NT$99 起的知識委託",
-        "url": "https://newoo.isnowfriend.com/"
+        "url": "https://newoo.isnowfriend.com/",
+        "icon": "https://newoo.isnowfriend.com/icon.svg"
       },
       {
         "name": "Clipay",
@@ -72,7 +73,8 @@
       {
         "name": "tunebox",
         "desc": "共享點歌機：一機播放，大家點歌",
-        "url": "https://tunebox.isnowfriend.com/"
+        "url": "https://tunebox.isnowfriend.com/",
+        "icon": "https://tunebox.isnowfriend.com/favicon.svg"
       },
       {
         "name": "PDFluv",
@@ -83,7 +85,8 @@
       {
         "name": "MST 測速",
         "desc": "5 秒測出下載速度、Ping 與抖動",
-        "url": "https://myspeedtest.isnowfriend.com/"
+        "url": "https://myspeedtest.isnowfriend.com/",
+        "icon": "https://myspeedtest.isnowfriend.com/favicon.svg"
       },
       {
         "name": "嗨嗨",
