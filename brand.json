@@ -1,5 +1,5 @@
 {
-  "_comment": "站長卡 + 站群清單。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變, 不用重新部署。公開檔: 別放自架服務的網址。",
+  "_comment": "站長卡 + 作品 Dock。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變, 不用重新部署。owner.works 就是 Dock 上的圖示(照順序)。",
   "brand": {
     "name": "切版職人",
     "home": "https://jeffrey0117.github.io/",
@@ -8,13 +8,101 @@
   "owner": {
     "name": "切版職人",
     "links": [
-      { "label": "Pipee：拖放部署，即時上線", "url": "https://pipee.tw/" },
-      { "label": "Pokkit：隨手一丟就分享", "url": "https://pokkit.pipee.tw/" },
-      { "label": "我做的所有東西", "url": "https://jeffrey0117.github.io/" }
+      {
+        "label": "Pipee：拖放部署，即時上線",
+        "url": "https://pipee.tw/"
+      },
+      {
+        "label": "Pokkit：隨手一丟就分享",
+        "url": "https://pokkit.pipee.tw/"
+      },
+      {
+        "label": "我做的所有東西",
+        "url": "https://jeffrey0117.github.io/"
+      }
+    ],
+    "works": [
+      {
+        "name": "Pipee",
+        "desc": "拖放部署，即時上線",
+        "url": "https://pipee.tw/",
+        "icon": "https://pipee.tw/apple-touch-icon.png"
+      },
+      {
+        "name": "Pokkit",
+        "desc": "隨手一丟，拿短網址分享",
+        "url": "https://pokkit.pipee.tw/",
+        "icon": "https://pokkit.pipee.tw/apple-touch-icon.png"
+      },
+      {
+        "name": "拍吧",
+        "desc": "貼一段稿，剩下交給我：自動出短影片",
+        "url": "https://plottr.isnowfriend.com/",
+        "icon": "https://plottr.isnowfriend.com/favicon.svg?v=duck"
+      },
+      {
+        "name": "takeENGLISH",
+        "desc": "這句英文，影集都怎麼說？",
+        "url": "https://phrase.pipee.tw/",
+        "icon": "https://phrase.pipee.tw/icon-192.png"
+      },
+      {
+        "name": "ReelScript",
+        "desc": "看影片，學英文",
+        "url": "https://reelscript.isnowfriend.com/",
+        "icon": "https://reelscript.isnowfriend.com/favicon-32.png"
+      },
+      {
+        "name": "Classroo",
+        "desc": "拿回你的教室：線上課程與數位商品",
+        "url": "https://classroo.tw/",
+        "icon": "https://classroo.tw/favicon.png"
+      },
+      {
+        "name": "Newoo",
+        "desc": "NT$99 起的知識委託",
+        "url": "https://newoo.isnowfriend.com/"
+      },
+      {
+        "name": "Clipay",
+        "desc": "雙語字幕翻譯草稿市集",
+        "url": "https://clipay.isnowfriend.com/",
+        "icon": "https://clipay.isnowfriend.com/favicon.svg"
+      },
+      {
+        "name": "tunebox",
+        "desc": "共享點歌機：一機播放，大家點歌",
+        "url": "https://tunebox.isnowfriend.com/"
+      },
+      {
+        "name": "PDFluv",
+        "desc": "PDF 英翻中，對照著讀",
+        "url": "https://pdfluv.isnowfriend.com/",
+        "icon": "https://pdfluv.isnowfriend.com/icon.svg"
+      },
+      {
+        "name": "MST 測速",
+        "desc": "5 秒測出下載速度、Ping 與抖動",
+        "url": "https://myspeedtest.isnowfriend.com/"
+      },
+      {
+        "name": "嗨嗨",
+        "desc": "匿名一對一聊天",
+        "url": "https://hihi.pipee.tw/",
+        "icon": "https://hihi.pipee.tw/favicon.svg"
+      }
     ]
   },
   "tools": [
-    { "name": "Pipee", "blurb": "拖放部署即時上線", "url": "https://pipee.tw/" },
-    { "name": "Pokkit", "blurb": "丟檔案拿短網址", "url": "https://pokkit.pipee.tw/" }
+    {
+      "name": "Pipee",
+      "blurb": "拖放部署即時上線",
+      "url": "https://pipee.tw/"
+    },
+    {
+      "name": "Pokkit",
+      "blurb": "丟檔案拿短網址",
+      "url": "https://pokkit.pipee.tw/"
+    }
   ]
 }
