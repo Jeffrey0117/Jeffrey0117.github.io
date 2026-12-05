@@ -1,5 +1,5 @@
 {
-  "_comment": "站長卡 + 作品 Dock。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變, 不用重新部署。owner.works 就是 Dock 上的圖示(照順序)。",
+  "_comment": "站長卡 + 作品 Dock。改這一份, 有裝 brand-footer-kit 的站 10 分鐘內跟著變。owner.works 照順序;沒有 group 的直接擺在 Dock 上,有 group 的收進同名的分類堆疊。",
   "brand": {
     "name": "切版職人",
     "home": "https://jeffrey0117.github.io/",
@@ -41,112 +41,213 @@
         "icon": "https://plottr.isnowfriend.com/favicon.svg?v=duck"
       },
       {
+        "name": "Classroo",
+        "desc": "拿回你的教室：線上課程與數位商品",
+        "url": "https://classroo.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/classroo.png"
+      },
+      {
         "name": "takeENGLISH",
         "desc": "這句英文，影集都怎麼說？",
         "url": "https://phrase.pipee.tw/",
-        "icon": "https://phrase.pipee.tw/icon-192.png"
+        "icon": "https://phrase.pipee.tw/icon-192.png",
+        "group": "學英文"
       },
       {
         "name": "ReelScript",
         "desc": "看影片，學英文",
         "url": "https://reelscript.isnowfriend.com/",
-        "icon": "https://reelscript.isnowfriend.com/favicon-32.png"
-      },
-      {
-        "name": "Classroo",
-        "desc": "拿回你的教室：線上課程與數位商品",
-        "url": "https://classroo.tw/",
-        "icon": "https://classroo.tw/favicon.png"
-      },
-      {
-        "name": "Newoo",
-        "desc": "NT$99 起的知識委託",
-        "url": "https://newoo.isnowfriend.com/",
-        "icon": "https://newoo.isnowfriend.com/icon.svg"
-      },
-      {
-        "name": "Clipay",
-        "desc": "雙語字幕翻譯草稿市集",
-        "url": "https://clipay.isnowfriend.com/",
-        "icon": "https://clipay.isnowfriend.com/favicon.svg"
-      },
-      {
-        "name": "Makee",
-        "desc": "數位打工 × 帳號交易平台",
-        "url": "https://makee.isnowfriend.com/",
-        "icon": "https://makee.isnowfriend.com/icon.svg"
-      },
-      {
-        "name": "Quickky",
-        "desc": "不靠演算法、不怕被封的個人頁",
-        "url": "https://quickky.isnowfriend.com/",
-        "icon": "https://quickky.isnowfriend.com/static/icon-180.png"
-      },
-      {
-        "name": "揪可樂",
-        "desc": "台中小聚・讀書會・英文聊天",
-        "url": "https://wemeet.pipee.tw/",
-        "icon": "https://wemeet.pipee.tw/logo-icon.png"
+        "icon": "https://reelscript.isnowfriend.com/favicon-32.png",
+        "group": "學英文"
       },
       {
         "name": "杰神英文",
         "desc": "短影片學英文",
         "url": "https://english.isnowfriend.com/",
-        "icon": "https://english.isnowfriend.com/uploads/mw4gaebr-bad87aca-jeffrey-logo.png"
-      },
-      {
-        "name": "tunebox",
-        "desc": "共享點歌機：一機播放，大家點歌",
-        "url": "https://tunebox.isnowfriend.com/",
-        "icon": "https://tunebox.isnowfriend.com/favicon.svg"
+        "icon": "https://jeffrey0117.github.io/assets/dock/jeffrey.png",
+        "group": "學英文"
       },
       {
         "name": "PDFluv",
         "desc": "PDF 英翻中，對照著讀",
         "url": "https://pdfluv.isnowfriend.com/",
-        "icon": "https://pdfluv.isnowfriend.com/icon.svg"
+        "icon": "https://pdfluv.isnowfriend.com/icon.svg",
+        "group": "學英文"
+      },
+      {
+        "name": "Clipay",
+        "desc": "雙語字幕翻譯草稿市集",
+        "url": "https://clipay.isnowfriend.com/",
+        "icon": "https://clipay.isnowfriend.com/favicon.svg",
+        "group": "學英文"
+      },
+      {
+        "name": "Newoo",
+        "desc": "NT$99 起的知識委託",
+        "url": "https://newoo.isnowfriend.com/",
+        "icon": "https://newoo.isnowfriend.com/icon.svg",
+        "group": "賺錢市集"
+      },
+      {
+        "name": "Makee",
+        "desc": "數位打工 × 帳號交易平台",
+        "url": "https://makee.isnowfriend.com/",
+        "icon": "https://makee.isnowfriend.com/icon.svg",
+        "group": "賺錢市集"
+      },
+      {
+        "name": "Quickky",
+        "desc": "不靠演算法、不怕被封的個人頁",
+        "url": "https://quickky.isnowfriend.com/",
+        "icon": "https://quickky.isnowfriend.com/static/icon-180.png",
+        "group": "賺錢市集"
       },
       {
         "name": "OG-og",
         "desc": "OG 圖試衣間：貼網址挑模板出圖",
         "url": "https://og.isnowfriend.com/",
-        "icon": "https://og.isnowfriend.com/favicon.svg"
+        "icon": "https://og.isnowfriend.com/favicon.svg",
+        "group": "創作工具"
       },
       {
         "name": "ReelMaker",
         "desc": "短影片知識圖解",
         "url": "https://reelmaker.isnowfriend.com/",
-        "icon": "https://reelmaker.isnowfriend.com/favicon.svg"
+        "icon": "https://reelmaker.isnowfriend.com/favicon.svg",
+        "group": "創作工具"
       },
       {
-        "name": "PlanDone",
-        "desc": "一年計畫日記",
-        "url": "https://plandone.isnowfriend.com/",
-        "icon": "https://plandone.isnowfriend.com/favicon.svg"
+        "name": "AutoCard",
+        "desc": "社群圖文編輯器",
+        "url": "https://autocard.pipee.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/autocard.svg",
+        "group": "創作工具"
       },
       {
-        "name": "換書不可",
-        "desc": "換書社群",
-        "url": "https://happybook.isnowfriend.com/",
-        "icon": "https://happybook.isnowfriend.com/favicon.png"
+        "name": "圖片加字",
+        "desc": "圖片上加文字，馬上下載",
+        "url": "https://text2img.pipee.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/text2img.svg",
+        "group": "創作工具"
       },
       {
-        "name": "MST 測速",
-        "desc": "5 秒測出下載速度、Ping 與抖動",
-        "url": "https://myspeedtest.isnowfriend.com/",
-        "icon": "https://myspeedtest.isnowfriend.com/favicon.svg"
+        "name": "SimPPT",
+        "desc": "簡單做簡報",
+        "url": "https://simppt.isnowfriend.com/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/simppt.svg",
+        "group": "創作工具"
+      },
+      {
+        "name": "tunebox",
+        "desc": "共享點歌機：一機播放，大家點歌",
+        "url": "https://tunebox.isnowfriend.com/",
+        "icon": "https://tunebox.isnowfriend.com/favicon.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "棋吧",
+        "desc": "免登入、沒廣告的線上五子棋",
+        "url": "https://qiba.pipee.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/qiba.svg",
+        "group": "小玩具"
       },
       {
         "name": "嗨嗨",
         "desc": "匿名一對一聊天",
         "url": "https://hihi.pipee.tw/",
-        "icon": "https://hihi.pipee.tw/favicon.svg"
+        "icon": "https://hihi.pipee.tw/favicon.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "MST 測速",
+        "desc": "5 秒測出下載速度、Ping 與抖動",
+        "url": "https://myspeedtest.isnowfriend.com/",
+        "icon": "https://myspeedtest.isnowfriend.com/favicon.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "PlanDone",
+        "desc": "一年計畫日記",
+        "url": "https://plandone.isnowfriend.com/",
+        "icon": "https://plandone.isnowfriend.com/favicon.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "換書不可",
+        "desc": "換書社群",
+        "url": "https://happybook.isnowfriend.com/",
+        "icon": "https://happybook.isnowfriend.com/favicon.png",
+        "group": "小玩具"
       },
       {
         "name": "Can We Back?",
         "desc": "挽回指數分析",
         "url": "https://canweback.isnowfriend.com/",
-        "icon": "https://canweback.isnowfriend.com/apple-touch-icon.png"
+        "icon": "https://canweback.isnowfriend.com/apple-touch-icon.png",
+        "group": "小玩具"
+      },
+      {
+        "name": "揪可樂",
+        "desc": "台中小聚・讀書會・英文聊天",
+        "url": "https://wemeet.pipee.tw/",
+        "icon": "https://wemeet.pipee.tw/logo-icon.png",
+        "group": "小玩具"
+      },
+      {
+        "name": "copad",
+        "desc": "共同編輯筆記",
+        "url": "https://pad.pipee.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/copad.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "readdy",
+        "desc": "把文章變成好讀的純文字連結",
+        "url": "https://readdy.pipee.tw/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/readdy.svg",
+        "group": "小玩具"
+      },
+      {
+        "name": "RePic",
+        "desc": "桌面看圖：虛擬相簿、裁切、標註",
+        "url": "https://github.com/Jeffrey0117/RePic",
+        "icon": "https://jeffrey0117.github.io/assets/dock/repic.png",
+        "group": "桌面程式"
+      },
+      {
+        "name": "ReVid",
+        "desc": "自動上字幕、點單字查意思的播放器",
+        "url": "https://github.com/Jeffrey0117/ReVid",
+        "icon": "https://jeffrey0117.github.io/assets/dock/revid.png",
+        "group": "桌面程式"
+      },
+      {
+        "name": "MemoryGuy",
+        "desc": "抓記憶體洩漏、不殺程序就釋放 RAM",
+        "url": "https://github.com/Jeffrey0117/MemoryGuy",
+        "icon": "https://jeffrey0117.github.io/assets/dock/memoryguy.svg",
+        "group": "桌面程式"
+      },
+      {
+        "name": "Pipeer",
+        "desc": "說一句話，AI 做網站一鍵上線",
+        "url": "https://pipee.tw/pipeer",
+        "icon": "https://pipee.tw/apple-touch-icon.png",
+        "group": "桌面程式"
+      },
+      {
+        "name": "DuckShot",
+        "desc": "截圖工具，內建文字辨識",
+        "url": "https://github.com/Jeffrey0117/DuckShot",
+        "icon": "https://jeffrey0117.github.io/assets/dock/duckshot.png",
+        "group": "桌面程式"
+      },
+      {
+        "name": "dukRead",
+        "desc": "點字就查的英文 PDF 閱讀器",
+        "url": "https://jeffrey0117.github.io/dukread/",
+        "icon": "https://jeffrey0117.github.io/assets/dock/dukread.png",
+        "group": "桌面程式"
       }
     ]
   },
